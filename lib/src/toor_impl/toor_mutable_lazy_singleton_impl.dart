@@ -14,7 +14,7 @@ class _ToorMutableLazySingletonImpl<T> extends ToorMutableLocator<T>
     return () => throw ToorUninitializedMutableSingletonException<T>();
   }
 
-  late final FactoryFunc<T> _initialLazySingletonCreator;
+  late FactoryFunc<T> _initialLazySingletonCreator;
 
   @override
   late FactoryFunc<T> lazySingletonCreator;
